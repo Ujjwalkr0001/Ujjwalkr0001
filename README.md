@@ -71,19 +71,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ujjwalkr0001&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujjwalkr0001&layout=compact&hide_border=true&cache_seconds=86400" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ujjwalkr0001&hide_border=true" alt="streak stats" />
-</p>
-
----
-
 ### 🤝 Connect with Me
 
 <p align="left">
