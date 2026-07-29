@@ -30,9 +30,15 @@
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
+  <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -45,10 +51,10 @@
 
 | Project | Description |
 |---|---|
-| **[Airline Booking System (Backend)](https://github.com/Ujjwalkr0001/AirlineBookingSystem--backend-)** | Scalable microservices backend for an airline booking system — Node.js, Express, MySQL, Sequelize ORM, handling flight management, bookings, and inter-service communication |
-| **[AI Interviewer](https://github.com/Ujjwalkr0001/AI-Interviewer)** | Interactive AI-powered app that conducts realistic mock interviews and generates a detailed performance score & feedback report |
-| **[Shopping Application (Forever)](https://github.com/Ujjwalkr0001/ShoppingApplication)** | Full-stack MERN e-commerce app with storefront, admin dashboard, JWT auth, Cloudinary uploads, persistent cart, and Stripe/Razorpay checkout |
-| **[Authentication System](https://github.com/Ujjwalkr0001/AuthenticationSystem)** | Full-stack auth app with bcrypt password hashing, OTP-based email verification, and OTP-based password reset |
+| **[Airline Booking System (Backend)](https://github.com/Ujjwalkr0001/AirlineBookingSystem--backend-)** | 4 independent microservices (Auth, Flights & Search, Booking, Reminder) — Node.js, Express 5, Sequelize, MySQL (separate DB per service), Axios for sync calls, RabbitMQ for async events, node-cron + Nodemailer for scheduled reminders, JWT + bcrypt auth |
+| **[AI Interviewer](https://github.com/Ujjwalkr0001/AI-Interviewer)** | Turborepo monorepo with Next.js web app, 100% TypeScript, shared UI/ESLint/TS-config packages, Bun package manager, deployed on Vercel — conducts mock interviews with scoring & feedback |
+| **[Shopping Application (Forever)](https://github.com/Ujjwalkr0001/ShoppingApplication)** | MERN e-commerce (frontend, admin, backend) — React 19, Vite, TailwindCSS v4, React Router v7 on the frontend; Express 5, MongoDB Atlas + Mongoose, Cloudinary, JWT auth on the backend; Stripe, Razorpay, and COD checkout |
+| **[Authentication System](https://github.com/Ujjwalkr0001/AuthenticationSystem)** | Full-stack auth app (client + server) with bcrypt password hashing and OTP-based email verification & password reset |
 | **[IndicSign](https://github.com/Ujjwalkr0001/IndicSign)** | Jupyter/Python project exploring Indic sign-language recognition |
 | **[Sentiment Analyzer](https://github.com/Ujjwalkr0001/Sentiment-Analyzer)** | Python-based sentiment analysis tool for text data |
 | **[Legal Risk Classifier](https://github.com/Ujjwalkr0001/legal-risk-classofier)** | TypeScript app for classifying legal risk in documents |
