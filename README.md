@@ -55,10 +55,6 @@
 | **[AI Interviewer](https://github.com/Ujjwalkr0001/AI-Interviewer)** | Turborepo monorepo with Next.js web app, 100% TypeScript, shared UI/ESLint/TS-config packages, Bun package manager, deployed on Vercel — conducts mock interviews with scoring & feedback |
 | **[Shopping Application (Forever)](https://github.com/Ujjwalkr0001/ShoppingApplication)** | MERN e-commerce (frontend, admin, backend) — React 19, Vite, TailwindCSS v4, React Router v7 on the frontend; Express 5, MongoDB Atlas + Mongoose, Cloudinary, JWT auth on the backend; Stripe, Razorpay, and COD checkout |
 | **[Authentication System](https://github.com/Ujjwalkr0001/AuthenticationSystem)** | Full-stack auth app (client + server) with bcrypt password hashing and OTP-based email verification & password reset |
-| **[IndicSign](https://github.com/Ujjwalkr0001/IndicSign)** | Jupyter/Python project exploring Indic sign-language recognition |
-| **[Sentiment Analyzer](https://github.com/Ujjwalkr0001/Sentiment-Analyzer)** | Python-based sentiment analysis tool for text data |
-| **[Legal Risk Classifier](https://github.com/Ujjwalkr0001/legal-risk-classofier)** | TypeScript app for classifying legal risk in documents |
-| **[Currency Converter](https://github.com/Ujjwalkr0001/Currecy-Converter)** | Responsive currency converter using live exchange-rate API with dynamic flag updates |
 
 ---
 
@@ -78,12 +74,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ujjwalkr0001&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujjwalkr0001&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ujjwalkr0001&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujjwalkr0001&layout=compact&hide_border=true&cache_seconds=86400" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ujjwalkr0001&hide_border=true" alt="streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=Ujjwalkr0001&hide_border=true" alt="streak stats" />
 </p>
 
 ---
