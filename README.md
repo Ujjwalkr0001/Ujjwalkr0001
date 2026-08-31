@@ -51,10 +51,11 @@
 
 | Project | Description |
 |---|---|
+| **[AI_PhoneCaller ](https://github.com/Ujjwalkr0001/AI_PhoneCaller)** | AI Caller is a Twilio-powered voice assistant for inbound/outbound sales and support calls. It uses live speech recognition, an LLM-driven sales/support flow, and text-to-speech to handle real-time conversations, capture lead details, schedule callbacks, and send WhatsApp follow-ups. |
 | **[Airline Booking System (Backend)](https://github.com/Ujjwalkr0001/AirlineBookingSystem--backend-)** | 4 independent microservices (Auth, Flights & Search, Booking, Reminder) — Node.js, Express 5, Sequelize, MySQL (separate DB per service), Axios for sync calls, RabbitMQ for async events, node-cron + Nodemailer for scheduled reminders, JWT + bcrypt auth |
 | **[AI Interviewer](https://github.com/Ujjwalkr0001/AI-Interviewer)** | Turborepo monorepo with Next.js web app, 100% TypeScript, shared UI/ESLint/TS-config packages, Bun package manager, deployed on Vercel — conducts mock interviews with scoring & feedback |
 | **[Shopping Application (Forever)](https://github.com/Ujjwalkr0001/ShoppingApplication)** | MERN e-commerce (frontend, admin, backend) — React 19, Vite, TailwindCSS v4, React Router v7 on the frontend; Express 5, MongoDB Atlas + Mongoose, Cloudinary, JWT auth on the backend; Stripe, Razorpay, and COD checkout |
-| **[Authentication System](https://github.com/Ujjwalkr0001/AuthenticationSystem)** | Full-stack auth app (client + server) with bcrypt password hashing and OTP-based email verification & password reset |
+
 
 ---
 
